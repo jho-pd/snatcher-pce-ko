@@ -1,6 +1,8 @@
 # 스내처 (Snatcher) PC엔진 CD-ROM² 한글패치
 
-Snatcher CD-ROMantic (PC엔진 SUPER CD-ROM², 1992, 코나미) 한국어 패치입니다.
+Snatcher CD-ROMantic (PC엔진 SUPER CD-ROM², 1992, 코나미) 한국어 패치(스내처 한글화, Snatcher Korean patch)입니다.
+
+소개 페이지: https://jho-pd.github.io/snatcher-pce-ko/
 
 본 패치는 원본 일본판 디스크에서 텍스트를 직접 뽑아내고, 한글 폰트, 대사창 처리, 음성 자막 엔진, 번역까지 처음부터 새로 만든 독자 작업물입니다. 번역은 일본어 음성과 원문만 기준으로 했습니다.
 
