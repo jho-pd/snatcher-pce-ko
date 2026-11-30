@@ -4,6 +4,8 @@ Snatcher CD-ROMantic (PC엔진 SUPER CD-ROM², 1992, 코나미) 한국어 패치
 
 소개 페이지: https://jho-pd.github.io/snatcher-pce-ko/
 
+안내 글: [디시인사이드 레트로게임기 갤러리](https://gall.dcinside.com/mgallery/board/view/?id=retrogame&no=258531) · [네이버 카페 한식구](https://cafe.naver.com/hansicgu/38949)
+
 본 패치는 원본 일본판 디스크에서 텍스트를 직접 뽑아내고, 한글 폰트, 대사창 처리, 음성 자막 엔진, 번역까지 처음부터 새로 만든 독자 작업물입니다. 번역은 일본어 음성과 원문만 기준으로 했습니다.
 
 - 다운로드: [Releases](https://github.com/jho-pd/snatcher-pce-ko/releases) 에서 최신 버전을 받으세요.
